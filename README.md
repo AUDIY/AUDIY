@@ -32,6 +32,8 @@ DSD Stream File (*.dsf) reader library written in C.
 Theme: [Efinix Trionを使って嵌ったこと](https://www.youtube.com/live/d1o-pCeE0zw?si=2i3ZyrXcQrpLXY6K&t=3636)
 2. [RTLを語る会(18) ～ おかえりaltera, こんにちはGowin (仮) ～](https://talkrtl.connpass.com/event/367389/)  
 Theme: [Questa FSEでアサーション検証やってみた](https://www.docswell.com/s/AUDIY/KYVJD3-2025-11-02-193838/1)
+2. [RTLを語る会 (19) ～ビバ道の壁 + AIの波 = FPGA新時代？ (仮)～](https://talkrtl.connpass.com/event/407094/)  
+Theme: [「経験ゼロ」とは言わない！言わせない！OSS機能検証ツールの紹介](https://www.docswell.com/s/AUDIY/ZDM8YD-2026-11-21-132718/1)
 
 ## Publications
 1. [Questa-Altera FPGA Starter Editionで始めるRTL検証](https://zenn.dev/audiy/books/fcd9c279361102)  
