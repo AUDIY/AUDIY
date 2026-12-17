@@ -9,10 +9,29 @@
 </a>
 
 ## About me
-An FPGA&CPLD engineer in a certain circuit design department.
+<table>
+<tr>
+<td width="65%" valign="top">
+
+An FPGA &amp; CPLD engineer in a certain circuit design department.
 What a pretty circuit!  
-X (Twitter): [@AUDIY14](https://twitter.com/AUDIY14)  
-GitHub: [AUDIY](https://github.com/AUDIY)  
+- Web Page (GitHub Pages)
+  [audiy.github.io](https://audiy.github.io/)  
+- X (Twitter)
+  [@AUDIY14](https://twitter.com/AUDIY14)  
+- GitHub
+  [github.com/AUDIY](https://github.com/AUDIY) 
+- Zenn
+  [zenn.dev/audiy](https://zenn.dev/audiy) 
+
+</td>
+<td width="35%" valign="top">
+
+<img src="./image.jpg" width="100%">
+
+</td>
+</tr>
+</table>
 
 ## I'm currently working on
 1. [FIR_x2](https://github.com/AUDIY/FIR_x2)  
